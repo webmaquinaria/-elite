@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portafolio Elite 2026</title>
+<meta name="claude:search" content="Sitio de catálogo y ayuda para equipos Elite: generadores a gasolina y diésel, motosoldadores e hidrolavadoras. Incluye una calculadora que dice si un generador soporta las herramientas y aparatos que se le conectan, y guías paso a paso para conectar, elegir aceite y cuidar el equipo. Fondo azul oscuro estilo catálogo industrial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Lato:wght@400;700;900&display=swap">
+<style>
+/* Plan: fondo azul marino, paneles azul profundo, azul Elite para acciones, claro para texto. Una sola columna central, rejillas que se apilan en móvil. */
+:root{--bg:#0A1A2F;--panel:#0B2E52;--panel2:#10375F;--blue:#0B63B5;--blue2:#3C8FDB;--ink:#EDF2F8;--mute:#A9BBD0;--line:#1D4670;--ok:#3DDC97;--warn:#FFC800;--bad:#FF6B5E;--f1:'Barlow Condensed','Arial Narrow',sans-serif;--f2:'Lato','Segoe UI',Arial,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--f2)}
+h1,h2,h3{font-family:var(--f1);font-weight:700;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:.01em}
+a{color:var(--blue2)}img{max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 18px}
+button,select,input{font:inherit}
+:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.nav{position:sticky;top:0;z-index:20;background:rgba(10,26,47,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;height:58px}
+.nav img{height:30px;width:auto}
+.nav nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+.nav nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;padding:8px 12px;border-radius:99px;white-space:nowrap}
+.nav nav a:hover{background:var(--panel)}
+.hero{padding:52px 0 36px;background:radial-gradient(900px 340px at 85% 0,#0B3A6E 0,transparent 70%)}
+.hero .wrap{text-align:center}.hero .btns{justify-content:center}.hero h1{max-width:20ch;margin-left:auto;margin-right:auto}
+.kick{font:700 13px var(--f2);letter-spacing:.14em;text-transform:uppercase;color:var(--blue2)}
+.hero h1{font-size:clamp(38px,7vw,68px);margin:8px auto 14px}.hero h1 .tr{visibility:hidden}.hero h1.typing .tc{border-right:.07em solid var(--blue2);margin-right:-.07em;animation:cb .7s steps(1) infinite}@keyframes cb{50%{border-color:transparent}}
+.hero p{color:var(--mute);font-size:18px;max-width:52ch;margin:0 auto 22px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;border:0;border-radius:99px;padding:12px 22px;font-weight:700;text-decoration:none;cursor:pointer}
+.btn:hover{background:#0E75D4}.btn.ghost{background:transparent;border:2px solid var(--line);color:var(--ink)}.btn.ghost:hover{border-color:var(--blue2)}
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:860px;margin:26px auto 0}.cats button{background:var(--panel);border:2px solid var(--line);color:var(--ink);border-radius:20px;padding:14px 12px 16px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;font:inherit}.cats button:hover{border-color:var(--blue2)}.cats button[aria-pressed=true]{background:var(--panel2);border-color:var(--blue2)}.cats .ct{width:100%;max-width:150px;aspect-ratio:1;border-radius:14px;background:linear-gradient(160deg,#EDF2F8,#C9DBEE);position:relative;overflow:hidden;margin-bottom:6px}.cats .ct img{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);object-fit:contain}.cats b{font:700 26px var(--f1)}.cats small{color:var(--mute);font-size:13px;line-height:1.3}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.steps3 a{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);display:block}
+.steps3 b{font:700 22px var(--f1);display:block}.steps3 span{color:var(--mute);font-size:14px}
+.steps3 a:hover{border-color:var(--blue2)}
+section.s{padding:54px 0}section.alt{background:#081525}
+.s h2{font-size:clamp(32px,5vw,48px)}.lead{color:var(--mute);max-width:64ch;margin:8px 0 22px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.tab{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:9px 16px;font-weight:700;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--blue);border-color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{background:linear-gradient(160deg,#EDF2F8,#C9DBEE);height:200px;display:grid;place-items:center;padding:14px;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:contain}
+.card .ph{cursor:zoom-in;position:relative}.card .ph::after{content:"Ver más";position:absolute;right:8px;bottom:8px;background:#0A1A2Fcc;color:#fff;font:700 11px var(--f2);padding:3px 9px;border-radius:99px}
+#lb{overflow-y:auto;position:fixed;inset:0;z-index:50;background:rgba(5,12,22,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px}#lb[hidden]{display:none}
+#lbi{max-width:100%;max-height:52vh;object-fit:contain;background:linear-gradient(160deg,#EDF2F8,#C9DBEE);border-radius:16px;padding:16px}
+#lbs{width:min(70vw,320px);aspect-ratio:1;background:#fff;border-radius:16px;display:grid;place-items:center}#lbs svg{width:60%;height:60%;fill:#0A5FD6}#lbcard{background:#F1F5FA;color:#0A1A2F;border-radius:16px;padding:20px 22px;width:min(92vw,460px);display:flex;flex-direction:column;align-items:center;gap:14px;box-shadow:0 8px 28px rgba(0,0,0,.35)}.lbspec{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;width:100%;margin:0}.lbspec div{display:grid;grid-template-columns:30px 1fr;gap:2px 10px;align-items:center;text-align:left}.lbspec svg{width:26px;height:26px;fill:var(--blue2);grid-row:span 2}.lbspec small{color:#5A6B80;font-size:12px;line-height:1}.lbspec b{font-size:15px;color:#0A1A2F}
+.lbspec .disc{display:block;grid-column:1/-1;background:#FFF3CD;color:#7A5200;border:1px solid #F0C75A;border-radius:10px;padding:9px 12px;font-weight:700;font-size:14px;text-align:center}#lbd{color:#44556A;max-width:46ch;text-align:center;font-size:15px}#lbd:empty,#lbt:empty{display:none}#lbt{font:700 30px var(--f1);color:#0A1A2F;text-align:center}#lbx{background:var(--blue);color:#fff;border:0;border-radius:99px;padding:10px 24px;font-weight:700;cursor:pointer}
+.card .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:28px}.pill{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--panel2);color:var(--ink);margin-right:4px}
+.pill.b{background:var(--blue)}.pill.w{background:#4a3a00;color:var(--warn)}
+.big{font:700 34px var(--f1);color:#fff}.big small{font:700 14px var(--f2);color:var(--mute);margin-left:4px}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;font-size:13.5px;color:var(--mute);margin:0}
+.spec b{color:var(--ink);font-weight:700}
+.card .btn{margin-top:auto;justify-content:center;padding:9px 14px;font-size:14px}
+.note{font-size:12.5px;color:var(--warn)}
+@media(max-width:600px){.cats{gap:8px}.cats button{padding:10px 6px 12px}.cats b{font-size:19px}.cats small{font-size:11.5px}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.grid{gap:10px}.card .ph{height:130px;padding:8px}.card h3{font-size:22px}.big{font-size:26px}.card .bd{padding:10px 11px 12px}.spec{font-size:12px;gap:3px 8px}.card .btn{font-size:13px;padding:8px 8px}.pill{font-size:11px}.steps3{grid-template-columns:1fr}.nav img{height:24px}}
+</style>
+<header class="nav"><div class="wrap"><a href="#inicio" id="home" aria-label="Ir al inicio"><img src="img/logo.png" alt="Elite Ujueta"></a><nav aria-label="Secciones"><a href="#catalogo">Catálogo</a><a href="#calculadora" data-v="gen">Calculadora</a><a href="#guias">Guías</a><a href="#preguntas">Dudas</a></nav></div></header>
+<section class="hero"><div class="wrap">
+<h1>Aquí tienes el apoyo que necesitas para elegir y usar tu equipo</h1>
+<p>Te orientamos con fichas claras, una calculadora de cargas y guías paso a paso, para que escojas bien y trabajes sin sobresaltos.</p>
+<div class="cats" id="cats" role="group" aria-label="Elige una categoría">
+<button type="button" data-v="gen" aria-pressed="true"><span class="ct"><img src="img2/2g65.png" alt=""></span><b>Generadores</b><small>Gasolina y diésel</small></button>
+<button type="button" data-v="sol" aria-pressed="false"><span class="ct"><img src="img2/msg265i.png" alt=""></span><b>Motosoldadores</b><small>Soldadura sin red eléctrica</small></button>
+<button type="button" data-v="hid" aria-pressed="false"><span class="ct"><img src="img2/gpw3123.png" alt=""></span><b>Hidrolavadoras</b><small>A gasolina, uso industrial</small></button></div>
+</div>
+<div class="wrap" data-v="gen"><div class="steps3">
+<a href="#calculadora"><b>1. Elige tus equipos</b><span>Electrodomésticos, herramientas genéricas o herramientas de la marca.</span></a>
+<a href="#calculadora"><b>2. Mira tu generador</b><span>Te sugerimos el que cumple con la potencia.</span></a>
+<a href="#guias"><b>3. Úsalo sin errores</b><span>Conexión, aceite y cuidados paso a paso.</span></a></div></div>
+</section>
+<section class="s" id="catalogo"><div class="wrap">
+<h2 id="catTitle">Catálogo de generadores</h2><p class="lead" id="catLead"></p>
+<div class="tabs" id="tabs" role="group" aria-label="Filtrar por tipo"></div>
+<div class="grid" id="grid"></div>
+<p class="note" id="catnote" style="margin-top:14px"></p>
+</div></section>
+<style>
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}.app{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}.app small{color:var(--blue2);font:700 13px var(--f2);letter-spacing:.08em;text-transform:uppercase}.app b{font:700 32px var(--f1);line-height:1}.app .mods{align-self:flex-start;background:var(--blue);color:#fff;border-radius:99px;padding:3px 12px;font-weight:700;font-size:14px}.app p{margin:0;color:var(--mute);font-size:14.5px}.app.go{justify-content:center;background:#fff;border:2px solid #fff;color:#0A1A2F;box-shadow:0 2px 10px rgba(0,0,0,.25)}.app.go small{color:#0B63B5}.app.go b{color:#0A1A2F}.app.go p{color:#3A4B60}.app.go:hover{background:#EDF2F8;border-color:#EDF2F8}@media(max-width:860px){.apps{grid-template-columns:minmax(0,1fr)}}
+
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}.modes button{background:var(--panel);border:2px solid var(--line);color:var(--ink);border-radius:18px;padding:16px 22px;text-align:left;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:4px;font:inherit;line-height:1.35}.modes button[aria-pressed=true]{border-color:var(--blue2);background:var(--panel2)}.modes b{font:700 28px var(--f1);color:#fff;letter-spacing:.04em}.modes span{font-size:13px;color:var(--mute);display:block}
+.calc{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:start}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}
+.box h3{font-size:26px;margin-bottom:10px}
+label.f{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+select,input[type=number]{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 12px;width:100%}
+.ctabs{display:flex;gap:8px;margin-bottom:6px;overflow-x:auto;padding-bottom:4px}
+.ctab{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:14px;padding:10px 4px;font-weight:700;font-size:13px;cursor:pointer;line-height:1.2;flex:1 0 auto;min-width:118px;white-space:nowrap}
+.ctab[aria-pressed=true]{background:var(--blue);border-color:var(--blue2)}.ctab small{display:block;font-weight:400;color:#cfe0f3;font-size:12px;margin-top:2px}
+.h1row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}.h1row h3{margin:0}.btn.clr{background:#fff;color:#0A1A2F;border:2px solid #fff;border-radius:12px;padding:9px 16px;font-size:14px;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.25)}.btn.clr:hover{background:#EDF2F8;border-color:#EDF2F8}.clr svg{width:18px;height:18px;fill:#0B63B5}.grp{margin-top:16px}.grp.acc{margin-top:8px}.gh{width:100%;display:flex;align-items:center;gap:10px;background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:14px;padding:13px 16px;cursor:pointer;font:700 20px var(--f1);text-align:left}.gh .gn{flex:1}.gh .gc{font:700 12px var(--f2);color:#fff;background:var(--blue);border-radius:99px;padding:2px 9px}.gh .gc:empty{display:none}.gh::after{content:"+";font-size:26px;color:var(--blue2);line-height:1}.gh[aria-expanded=true]::after{content:"−"}.gh[aria-expanded=true]{border-color:var(--blue2)}.grp h4{margin:0 0 6px;font:700 13px var(--f2);letter-spacing:.12em;text-transform:uppercase;color:var(--blue2)}
+.tnote{background:var(--panel2);border-radius:12px;padding:10px 12px;font-size:13.5px;color:var(--mute);margin-top:12px}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.row[hidden]{display:none}
+.th{width:64px;height:64px;border-radius:14px;background:linear-gradient(160deg,#EDF2F8,#C9DBEE);display:grid;place-items:center;cursor:zoom-in;border:0;position:relative;overflow:hidden}
+.th.ic{background:#fff}.th.ic svg{fill:#0A5FD6}
+.th img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:contain}.th svg{width:70%;height:70%;fill:var(--blue)}
+.row .nm{font-weight:700;font-size:15px;line-height:1.25}.row .sub{font-size:12.5px;color:var(--mute)}
+.row .ctl{display:flex;align-items:center;gap:8px;flex-direction:column;align-items:flex-end}
+.row .par{grid-column:1/-1;display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mute);padding-left:76px;flex-wrap:wrap}
+.row .par input,.row .par select{width:110px;padding:6px 9px}
+.st{display:flex;align-items:center;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.st button{background:var(--panel2);color:#fff;border:0;width:34px;height:34px;font-size:18px;cursor:pointer}
+.st button:hover{background:var(--blue)}.st span{min-width:30px;text-align:center;font-weight:900}
+.pk{font-weight:700;color:var(--mute);font-size:12.5px;white-space:nowrap}
+.res{position:sticky;top:70px;display:grid;gap:14px}
+.rcard{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;margin-bottom:8px}
+.rcard .th{width:96px;height:96px}
+.rcard b{font:700 32px var(--f1);display:block}
+.verd{border-radius:14px;padding:12px 14px;margin:8px 0 12px;font-weight:900;font-size:19px}
+.v-ok{background:#0d3b2e;color:var(--ok)}.v-mid{background:#463900;color:var(--warn)}.v-bad{background:#4a1f1b;color:var(--bad)}.v-no{background:var(--panel2);color:var(--mute)}
+.meter{height:16px;border-radius:99px;background:var(--bg);overflow:hidden;position:relative;border:1px solid var(--line)}
+.meter i{display:block;height:100%;width:0;background:var(--ok);transition:width .25s}
+.meter u{position:absolute;left:66.6%;top:0;bottom:0;border-left:2px dashed #fff8}
+.kv{display:grid;grid-template-columns:1fr auto;gap:6px 10px;margin:14px 0 0;font-size:14.5px}.kv dd{margin:0;font-weight:900;text-align:right}.kv dt{color:var(--mute)}
+.warns{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:13.5px}.warns li{background:#463900;color:#ffe58a;border-radius:10px;padding:8px 10px}
+.rec{margin-top:14px;font-size:14px}.rec b{color:#fff}
+.opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.opts button{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:5px 12px;font-weight:700;font-size:13px;cursor:pointer}.alt button:hover{border-color:var(--blue2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{font-size:13px;padding:4px 11px;border-radius:99px;font-weight:700}.c-ok{background:#0d3b2e;color:var(--ok)}.c-mid{background:#463900;color:var(--warn)}.c-no{background:var(--panel2);color:#7f95ad;text-decoration:line-through}
+.watt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.citybar{margin-bottom:14px}.citybar p{margin:8px 0 0;color:var(--mute);font-size:13.5px}.crow{display:grid;gap:8px;grid-template-columns:1fr}.cty{display:grid;grid-template-columns:minmax(120px,1.2fr) minmax(60px,1fr) 90px 104px;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line);font-size:14px}.cty small{color:var(--mute)}.cty b{text-align:right}.cb{height:10px;background:var(--bg);border-radius:99px;overflow:hidden;border:1px solid var(--line)}.cb i{display:block;height:100%;background:var(--blue2)}.cty .chip{justify-self:end;text-align:center;white-space:nowrap}.c-bad{background:#4a1f1b;color:var(--bad)}@media(max-width:560px){.cty{grid-template-columns:1fr 70px 80px}.cty .cb{display:none}}
+.mini{display:none}
+@media(max-width:560px){.modes{grid-template-columns:1fr}}
+.gdd{position:relative}.gbtn,.gopt{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:left;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 12px 8px 8px;cursor:pointer;font:inherit}.gbtn[aria-expanded=true]{border-color:var(--blue2)}.gbtn::after{content:"";width:10px;height:10px;border-right:3px solid var(--blue2);border-bottom:3px solid var(--blue2);transform:rotate(45deg);margin:-4px 4px 0 0}.gbtn[aria-expanded=true]::after{transform:rotate(-135deg);margin-top:4px}.gpanel{position:absolute;z-index:15;left:0;right:0;top:calc(100% + 6px);max-height:min(60vh,420px);overflow-y:auto;background:var(--panel);border:1px solid var(--blue2);border-radius:16px;padding:6px;box-shadow:0 14px 34px #000a}.gpanel[hidden]{display:none}.gopt{grid-template-columns:56px minmax(0,1fr);border:0;background:transparent;border-radius:12px}.gopt:hover,.gopt[aria-selected=true]{background:var(--panel2)}.gt{width:56px;height:56px;border-radius:12px;background:linear-gradient(160deg,#EDF2F8,#C9DBEE);position:relative;overflow:hidden}.gt img{position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px);object-fit:contain}.gbtn b,.gopt b{font:700 22px var(--f1);display:block}.gbtn small,.gopt small{color:var(--mute);font-size:12.5px}.vlist{display:grid;gap:8px;margin-top:8px}.vi{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:8px;cursor:pointer;text-align:left;color:var(--ink);width:100%}.vi:hover{border-color:var(--blue2)}.vi .th{width:64px;height:64px}.vi b{font:700 24px var(--f1);display:block}.vi small{color:var(--mute);font-size:12.5px}.tag{font-size:12px;font-weight:900;padding:4px 10px;border-radius:99px;white-space:nowrap}.t-ok{background:#0d3b2e;color:var(--ok)}.t-mid{background:#463900;color:var(--warn)}.modes b small{display:block;font:700 12px var(--f2);letter-spacing:.1em;text-transform:uppercase;color:var(--blue2)}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.calc>*{min-width:0}.res{position:static}.mini{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:30;border-radius:16px;padding:10px 14px;justify-content:space-between;align-items:center;font-weight:900;box-shadow:0 8px 24px #0009;gap:10px}.ctab{font-size:12.5px}.row{grid-template-columns:56px minmax(0,1fr) auto}.th{width:56px;height:56px}.row .par{padding-left:0}}
+</style>
+<section class="s" id="aplicaciones" data-v="gen"><div class="wrap">
+<h2>¿Qué generador necesito?</h2><p class="lead">Una guía rápida por tipo de trabajo. Para afinar la elección, suma tus equipos en la calculadora.</p>
+<div class="apps">
+<div class="app"><small>Hogar y trabajo de campo</small><b>0,8 kW</b><span class="mods">2G10i</span><p>Más eficiente en combustible, liviano y fácil de transportar. Menos emisiones y protege los aparatos electrónicos.</p></div>
+<div class="app"><small>Comida móvil, comercio informal y agro</small><b>0,9 – 1,3 kW</b><span class="mods">2G950 · 2G13</span><p>Soporte eléctrico para herramientas y artículos de tamaño pequeño.</p></div>
+<div class="app"><small>Comercio, construcción y agro</small><b>2,5 kW</b><span class="mods">2G25</span><p>Herramientas y artículos de tamaño pequeño y mediano.</p></div>
+<div class="app"><small>Contratistas · potencia media</small><b>4 – 6,5 kW</b><span class="mods">2G40 · 2G65</span><p>Pulidoras, rotomartillos y taladros. El 2G40 alimenta un hogar de consumo medio; el 2G65 es apto para el soldador Elite Arc 180S.</p></div>
+<div class="app"><small>Contratistas · potencia alta</small><b>8 – 9 kW</b><span class="mods">2G80 · 2G100</span><p>Suma demoledores y tronzadoras. Aptos para los soldadores Elite Arc 180S y Arc 220S.</p></div>
+<a class="app go" href="#calculadora"><small>¿Ya sabes qué vas a conectar?</small><b>Ir a la calculadora</b><p>Elige tus equipos y te sugerimos el generador que cumple con la potencia.</p></a>
+</div></div></section>
+<section class="s alt" id="calculadora" data-v="gen"><div class="wrap">
+<h2>Calcula tus cargas</h2>
+<p class="lead">Elige cómo quieres empezar. Son dos procesos distintos, y puedes cambiar de uno a otro cuando quieras.</p>
+<div class="modes" id="modes" role="group" aria-label="Cómo quieres empezar"><button type="button" data-mode="A" aria-pressed="true"><b>OPCIÓN 1</b><span>Marca todo lo que vas a conectar y te decimos qué generadores lo soportan.</span></button><button type="button" data-mode="B" aria-pressed="false"><b>OPCIÓN 2</b><span>Elige tu generador y mira qué le puedes conectar sin que se sobrecargue.</span></button></div>
+<div class="box citybar"><label class="f" for="csel">Ciudad donde vas a usar el generador</label><div class="crow"><select id="csel"></select><input type="number" id="calt" min="0" max="4500" placeholder="Metros sobre el nivel del mar" hidden aria-label="Altura en metros"></div><p id="cinfo">Sin ajuste: al nivel del mar el generador entrega toda su potencia.</p></div>
+<div class="calc">
+<div class="box"><div id="pickB" hidden style="margin-bottom:18px"><h3>1. Tu generador</h3><label class="f" id="glab">Elige el modelo</label><select id="gsel" hidden></select><div class="gdd" id="gdd"><button type="button" class="gbtn" id="gbtn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="glab gbtn"></button><div class="gpanel" id="gpanel" role="listbox" aria-labelledby="glab" hidden></div></div></div>
+<div class="h1row"><h3 id="h1l">1. ¿Qué vas a conectar?</h3><button type="button" class="btn ghost clr" id="clr" aria-label="Limpiar todas las cantidades y empezar de nuevo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-3.5l-1-1h-5l-1 1H5v2h14M6 19a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7H6z"/></svg>Limpiar todo</button></div>
+<div class="ctabs" id="ctabs" role="group" aria-label="Tipo de equipo"></div>
+<div id="loads"></div></div>
+<div class="res">
+<ul class="warns" id="warns"></ul>
+<div class="box" id="viewA"><h3>Generadores que soportan tu carga</h3>
+<dl class="kv" style="margin:0 0 6px"><dt>Carga pico total</dt><dd id="totA">0 W</dd></dl>
+<div id="vhint" style="color:var(--mute);font-size:14px">Agrega equipos y aquí aparecen los generadores que los soportan.</div>
+<div class="vlist" id="vlist"></div>
+<p style="font-size:12.5px;color:var(--mute);margin:12px 0 0">Verde: la carga queda hasta el 80 % del generador. Amarillo: entre 80 % y 100 %, enciende los equipos de a uno. Toca uno para ver el detalle.</p></div>
+<div class="box" id="viewB" hidden><h3>¿Lo soporta?</h3>
+<div class="rcard"><div class="th" id="gth" role="button" tabindex="0" style="visibility:hidden"></div><div><b id="gname">-</b><span id="gsub" style="color:var(--mute);font-size:14px"></span></div></div>
+<div id="verd" class="verd v-no">Agrega equipos para ver si los soporta</div>
+<div class="meter" aria-hidden="true"><i id="bar"></i><u></u></div>
+<dl class="kv"><dt>Carga pico total</dt><dd id="tot">0 W</dd><dt>Capacidad del generador</dt><dd id="cap">-</dd><dt>Uso de la capacidad</dt><dd id="pct">-</dd><dt>Corriente a 120 V</dt><dd id="a120">-</dd><dt>Corriente a 240 V</dt><dd id="a240">-</dd></dl>
+<div class="rec" id="rec"></div>
+<p style="font-size:12.5px;color:var(--mute);margin:12px 0 0">Verde: hasta 80 % de la capacidad. Amarillo: entre 80 % y 100 %, enciende los equipos de a uno. Rojo: supera al generador.</p></div>
+<div class="box"><h3>Ley de Watt</h3><p style="margin:0;color:var(--mute);font-size:14px">Potencia (W) = Voltaje (V) × Corriente (A). Escribe dos datos y te da el tercero.</p>
+<div class="watt"><div><label class="f" for="wP">W</label><input type="number" id="wP" min="0" placeholder="1500"></div><div><label class="f" for="wV">V</label><input type="number" id="wV" min="0" placeholder="120"></div><div><label class="f" for="wI">A</label><input type="number" id="wI" min="0" placeholder="12.5"></div></div>
+<p id="wOut" style="margin:10px 0 0;font-weight:700">Deja vacío el dato que quieres calcular.</p></div></div>
+</div>
+<div class="box" id="cityBox" hidden style="margin-top:18px"><h3>Potencia según la ciudad</h3><p class="lead" style="margin:0 0 8px" id="cityhint"></p><div id="cities"></div></div>
+<div class="box" id="soloBox" hidden style="margin-top:18px"><h3>Lo que este generador sostiene solo</h3><p class="lead" style="margin:0 0 4px" id="solohint"></p><div class="chips" id="solo"></div></div>
+</div></section>
+<div class="mini v-no" id="mini" data-v="gen" style="display:none"><span id="miniT">Carga: 0 W</span><a href="#calculadora" style="color:inherit" id="miniV">-</a></div>
+<style>
+.gar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}.gar div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}.gar b{display:block;font:700 30px var(--f1);color:var(--blue2)}.gar span{color:var(--mute);font-size:15px}@media(max-width:760px){.gar{grid-template-columns:minmax(0,1fr)}}
+#preguntas{background:#fff;--ink:#0A1A2F;--mute:#4A5C72;--panel:#F1F5FA;--panel2:#DCE8F5;--line:#C9D6E5;--blue2:#0B63B5;color:#0A1A2F}#preguntas details{box-shadow:0 1px 3px rgba(10,26,47,.08)}
+details{background:var(--panel);border:1px solid var(--line);border-radius:16px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;padding:16px 18px;font:700 24px var(--f1);display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:26px;color:var(--blue2)}details[open] summary::after{content:"−"}
+details .in{padding:0 18px 18px}
+ol.st2{counter-reset:n;list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ol.st2 li{counter-increment:n;display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start}
+ol.st2 li::before{content:counter(n);background:#fff;color:var(--blue);font-weight:900;width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+ol.st2 b{display:block}ol.st2 span{color:var(--mute)}
+.alert{background:#463900;color:#ffe58a;border-radius:12px;padding:10px 14px;margin:14px 0 0;font-size:14.5px}
+table.t{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:6px}table.t th,table.t td{text-align:left;padding:8px 10px;border-top:1px solid var(--line)}table.t th{color:var(--blue2);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}
+.tw{overflow-x:auto}.ih{display:flex;align-items:center;gap:12px}.hic{width:.9em;height:.9em;fill:var(--blue2);flex:none}.faqcats{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 18px}.faqcats button{display:flex;align-items:center;gap:10px;background:var(--panel);border:2px solid var(--line);color:var(--ink);border-radius:16px;padding:6px 16px 6px 6px;cursor:pointer;font:700 20px var(--f1)}.faqcats button[aria-pressed=true]{background:var(--panel2);border-color:var(--blue2)}.faqcats .ct{width:52px;height:52px;border-radius:12px;background:linear-gradient(160deg,#EDF2F8,#C9DBEE);position:relative;overflow:hidden;flex:none}.faqcats .ct img{position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px);object-fit:contain}@media(max-width:600px){.faqcats button{font-size:16px;padding:5px 10px 5px 5px;gap:6px}.faqcats .ct{width:40px;height:40px}}
+footer{padding:30px 0 90px;border-top:1px solid var(--line);color:var(--mute);font-size:13.5px}
+</style>
+<section class="s" id="guias"><div class="wrap">
+<h2 class="ih"><svg class="hic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m-5 8 5 5 5-5z"/></svg>Guías paso a paso</h2><p class="lead">Lo básico, sin tecnicismos. Siempre manda el manual de tu equipo; esto es una ayuda rápida.</p>
+<details open data-v="gen"><summary>Cómo conectar tu generador</summary><div class="in"><ol class="st2">
+<li><div><b>Ponlo afuera y ventilado</b><span>Nunca en garajes cerrados, cuartos ni cerca de ventanas. El escape produce monóxido de carbono. Déjalo sobre piso plano, seco y a cubierto de la lluvia.</span></div></li>
+<li><div><b>Revisa aceite y combustible</b><span>Con el motor apagado y frío. Aceite en el nivel del tapón medidor; gasolina o ACPM según el equipo (en los de 2 tiempos, mezcla). Mira la guía de aceite abajo.</span></div></li>
+<li><div><b>Deja todo desconectado</b><span>Apaga el interruptor del generador y desenchufa las cargas antes de arrancar.</span></div></li>
+<li><div><b>Arranca</b><span>Abre la llave de combustible, pon el interruptor en ON y cierra el choke si el motor está frío. Jala la cuerda o presiona el botón de arranque. Cuando prenda, abre el choke poco a poco.</span></div></li>
+<li><div><b>Espera 1 o 2 minutos</b><span>Así el motor y el voltaje se estabilizan antes de dar carga.</span></div></li>
+<li><div><b>Conecta primero lo que más consume</b><span>Después los demás, uno por uno y esperando que el motor se normalice. Usa la calculadora para saber si todo cabe.</span></div></li>
+<li><div><b>Usa extensiones adecuadas</b><span>Cable grueso (calibre apto para la corriente), lo más corto posible y sin empalmes. Un cable delgado se calienta y baja el voltaje.</span></div></li>
+<li><div><b>Para apagar</b><span>Desconecta las cargas, deja el motor 2 o 3 minutos en vacío y apágalo. No rellenes combustible con el motor caliente.</span></div></li></ol>
+<div class="alert">No conectes el generador al tablero de la casa con un cable "macho a macho". Para alimentar la instalación se usa un sistema de transferencia (ATS), instalado por un electricista. Los modelos marcados "Conector ATS" están preparados para eso.</div></div></details>
+<details data-v="gen"><summary>Qué aceite usar</summary><div class="in">
+<div class="tw"><table class="t"><thead><tr><th>Motor</th><th>Qué lleva</th><th>Dónde se echa</th></tr></thead><tbody>
+<tr><td>4 tiempos (la mayoría)</td><td>Aceite para motor de gasolina de 4 tiempos, de grado SAE 20W-50.</td><td>Por el tapón medidor, con el equipo plano. Llena hasta el borde de la varilla, sin pasarte.</td></tr>
+<tr><td>2 tiempos (2G950 y 2G11i A)</td><td>Gasolina mezclada con aceite para 2 tiempos, en proporción 50:1 (50 partes de gasolina por 1 de aceite).</td><td>Se mezcla antes en un recipiente limpio y se echa por el tanque. No lleva aceite aparte en el cárter.</td></tr>
+<tr><td>Diésel (ED6512, ED90A)</td><td>Aceite para motor diésel de grado SAE 15W-40 y ACPM como combustible.</td><td>Por el tapón medidor.</td></tr></tbody></table></div>
+<ol class="st2" style="margin-top:14px">
+<li><div><b>Revisa el nivel antes de cada uso</b><span>Un motor sin aceite suficiente se apaga solo o se daña.</span></div></li>
+<li><div><b>Primer cambio</b><span>A las primeras horas de uso (el manual indica cuántas), por el desgaste de rodaje.</span></div></li>
+<li><div><b>Cambios siguientes</b><span>Según las horas de trabajo que marque el manual, o antes si trabaja con polvo o calor fuerte.</span></div></li>
+<li><div><b>Gasolina fresca</b><span>Si vas a dejarlo guardado semanas, vacía el tanque o usa estabilizador. La gasolina vieja tapa el carburador.</span></div></li></ol></div></details>
+<details data-v="gen"><summary>Qué puedo conectar y qué no</summary><div class="in"><ol class="st2">
+<li><div><b>Mira la potencia de la placa</b><span>Cada equipo trae en una etiqueta los vatios (W). Si solo trae amperios, multiplica por el voltaje: W = V × A.</span></div></li>
+<li><div><b>Cuidado con lo que arranca fuerte</b><span>Motores (compresores, bombas, neveras, herramientas de corte) piden de 1,3 a 4 veces más al encender. Por eso existe la potencia pico.</span></div></li>
+<li><div><b>Suma todo</b><span>Usa la calculadora de arriba. Si queda en amarillo, enciende los equipos de a uno. Si queda en rojo, quita equipos o elige un generador más grande.</span></div></li>
+<li><div><b>Revisa el voltaje</b><span>Un equipo de 220 V necesita un generador con salida de 240 V. Los motores trifásicos necesitan un generador trifásico.</span></div></li>
+<li><div><b>Equipos delicados</b><span>Computadores, TV y routers funcionan mejor con generadores inversores, que entregan energía más estable.</span></div></li></ol></div></details>
+<details data-v="gen"><summary>Si algo falla</summary><div class="in"><div class="tw"><table class="t"><thead><tr><th>Síntoma</th><th>Revisa primero</th></tr></thead><tbody>
+<tr><td>No arranca</td><td>Combustible, llave de combustible abierta, interruptor en ON, nivel de aceite (algunos motores no arrancan si está bajo), bujía.</td></tr>
+<tr><td>Arranca pero se apaga al conectar</td><td>Sobrecarga: conecta menos equipos o de a uno.</td></tr>
+<tr><td>Hay motor pero no sale luz</td><td>Breaker o protector del generador, enchufe y extensión.</td></tr>
+<tr><td>Humo azul o mucho humo</td><td>Exceso de aceite o mezcla 2T mal hecha. Apágalo y revisa.</td></tr>
+<tr><td>Funciona irregular o "late"</td><td>Gasolina vieja, filtro o carburador sucios.</td></tr></tbody></table></div>
+<p style="color:var(--mute)">Si el problema sigue, acude a un punto de servicio autorizado y lleva la referencia del equipo.</p></div></details>
+<details open data-v="sol"><summary>Cómo usar tu motosoldador</summary><div class="in"><ol class="st2">
+<li><div><b>Ponlo afuera y ventilado</b><span>Como un generador, el motor produce monóxido de carbono. Nunca lo uses en espacios cerrados.</span></div></li>
+<li><div><b>Revisa aceite y gasolina</b><span>Con el motor apagado y frío. Aceite hasta el tapón medidor y combustible en el tanque.</span></div></li>
+<li><div><b>Elige el electrodo</b><span>Según el rango de amperaje de tu modelo (está en la ficha) y el grosor del metal.</span></div></li>
+<li><div><b>Conecta las pinzas</b><span>La de tierra, limpia y firme sobre el metal; y la del electrodo en el porta electrodo. Ajusta el amperaje.</span></div></li>
+<li><div><b>Protégete</b><span>Careta con filtro, guantes, ropa de manga larga y calzado cerrado. No mires el arco sin protección.</span></div></li>
+<li><div><b>Al terminar</b><span>Apaga el motor, deja enfriar y guarda las pinzas enrolladas y secas.</span></div></li></ol>
+<div class="alert">Los motosoldadores Elite llevan su propio motor y generador: no necesitan un generador aparte.</div></div></details>
+<details open data-v="hid"><summary>Cómo usar tu hidrolavadora a gasolina</summary><div class="in"><ol class="st2">
+<li><div><b>Ponla afuera y sobre piso plano</b><span>El motor produce gases: úsala en un lugar abierto.</span></div></li>
+<li><div><b>Revisa aceite y gasolina</b><span>Requiere aceite en el motor. Revisa el nivel antes de cada uso, con el motor apagado.</span></div></li>
+<li><div><b>Conecta el agua primero</b><span>Abre la llave y purga el aire apretando el gatillo antes de arrancar. Nunca la hagas funcionar sin agua.</span></div></li>
+<li><div><b>Arranca y trabaja</b><span>Arranca el motor y empieza a lavar desde lejos, acercándote poco a poco. No apuntes a personas, animales ni cables.</span></div></li>
+<li><div><b>Al terminar</b><span>Apaga el motor, suelta la presión apretando el gatillo, desconecta las mangueras y guárdala seca.</span></div></li></ol></div></details>
+</div></section>
+<section class="s alt" id="preguntas"><div class="wrap"><h2 class="ih"><svg class="hic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15.07 11.25-.9.92C13.45 12.89 13 13.5 13 15h-2v-.5c0-1.11.45-2.11 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41a2 2 0 0 0-2-2 2 2 0 0 0-2 2H8a4 4 0 0 1 4-4 4 4 0 0 1 4 4 3.2 3.2 0 0 1-.93 2.25M13 19h-2v-2h2M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10c0-5.53-4.5-10-10-10"/></svg>Dudas frecuentes</h2>
+<div class="faqcats" id="faqcats" role="group" aria-label="Dudas por categoría"><button type="button" data-f="gen" aria-pressed="true"><span class="ct"><img src="img2/2g65.png" alt=""></span>Generadores</button><button type="button" data-f="sol" aria-pressed="false"><span class="ct"><img src="img2/msg265i.png" alt=""></span>Motosoldadores</button><button type="button" data-f="hid" aria-pressed="false"><span class="ct"><img src="img2/gpw3123.png" alt=""></span>Hidrolavadoras</button></div>
+<details data-f="gen"><summary>¿Qué significa "potencia pico" o "máxima"?</summary><div class="in">Es la potencia que el equipo puede dar o necesitar por unos segundos, al arrancar. La que sostiene en trabajo continuo es menor. Por eso la calculadora deja un margen del 20 %.</div></details>
+<details data-f="gen"><summary>¿Por qué un compresor "pide más" que lo que dice la placa?</summary><div class="in">Los motores consumen mucho más al arrancar que cuando ya están girando. En herramientas se multiplica la placa por 1,3 a 2; en bombas, por 3 o 4.</div></details>
+<details data-f="gen"><summary>¿Cuál es la diferencia entre generador inversor y convencional?</summary><div class="in">El inversor entrega electricidad más limpia y estable (ideal para electrónica), es más liviano y silencioso, y ajusta el motor a la carga para gastar menos combustible. El convencional suele ser más económico y robusto para herramientas.</div></details>
+<details data-f="gen"><summary>¿Cuánto aceite lleva un generador?</summary><div class="in">La cantidad depende de cada modelo y está en su manual. No se llena "a ojo": se echa por el tapón medidor, se espera un minuto y se revisa el nivel hasta el borde indicado. Es mejor quedarse corto y completar que pasarse. Estamos reuniendo la capacidad exacta de cada modelo.</div></details>
+<details data-f="gen"><summary>¿Qué aceite usa un generador a gasolina?</summary><div class="in">Aceite para motor de gasolina de 4 tiempos, con grado de viscosidad <b>SAE 20W-50</b>. Se agrega por el tapón medidor, hasta el nivel indicado. Los generadores de 2 tiempos (2G950 y 2G11i A) son la excepción: usan gasolina mezclada con aceite para 2 tiempos, en proporción 50:1.</div></details>
+<details data-f="gen"><summary>¿Qué aceite usa un generador diésel?</summary><div class="in">Aceite para motor diésel, no de gasolina, con grado de viscosidad <b>SAE 15W-40</b>. Se agrega por el tapón medidor, hasta el nivel indicado, y el combustible es ACPM.</div></details>
+<details data-f="gen"><summary>¿Qué diferencia hay entre un generador a gasolina y uno diésel?</summary><div class="in">El de gasolina es más liviano, económico y fácil de arrancar: va bien para uso ocasional en casa, fincas y obra liviana. El diésel suele ser más pesado y costoso, pero resiste mejor el trabajo largo y gasta menos combustible por hora de uso.</div></details>
+<details data-f="gen"><summary>¿Qué pasa si le echo el combustible equivocado?</summary><div class="in">No lo enciendas. Si ya lo echaste, vacía el tanque y llévalo a un punto de servicio autorizado antes de arrancarlo.</div></details>
+<details data-f="gen"><summary>¿Por qué con motores solo se sugieren generadores de 240 V?</summary><div class="in">Porque en un generador se recomienda conectar las cargas tipo motor (bombas, compresores, motores) a 220 V. Así se reparte mejor la carga entre las dos fases del generador y no se descompensa en el momento del arranque, que es cuando el motor pide más energía.</div></details>
+<details data-f="gen"><summary>¿Por qué un generador pierde potencia en ciudades altas?</summary><div class="in">Los generadores funcionan con un motor de combustión, y a mayor altura hay menos oxígeno en el aire. Con menos oxígeno el motor quema menos combustible y entrega menos potencia.</div></details>
+<details data-f="gen"><summary>¿Cuánta potencia pierde según la altura?</summary><div class="in">Como regla práctica, cerca del 1 % por cada 100 metros sobre el nivel del mar. En Bogotá (unos 2.600 m) es alrededor del 26 %. La calculadora lo tiene en cuenta cuando eliges tu ciudad.</div></details>
+<details data-f="gen"><summary>¿Los datos son oficiales?</summary><div class="in">Salen del Catálogo Ujueta 2026. Las cargas de hogar y herramientas son valores de referencia; los equipos con "est." son estimaciones. Confirma siempre con la placa de tu equipo.</div></details>
+<details data-f="sol"><summary>¿El motosoldador necesita un generador aparte?</summary><div class="in">No. Trae su propio motor y generador, por eso sirve donde no hay red eléctrica.</div></details>
+<details data-f="sol"><summary>¿Qué electrodos puedo usar?</summary><div class="in">Depende del modelo: cada ficha indica el rango de amperaje y el grosor máximo de electrodo. Por ejemplo, el MSG235S trabaja con electrodos E6010, E6011, E6013, E7018 e inoxidable.</div></details>
+<details data-f="sol"><summary>¿Qué significa OCV?</summary><div class="in">Es el voltaje de circuito abierto: el voltaje entre las pinzas antes de soldar. Ayuda a encender el arco con más facilidad.</div></details>
+<details data-f="sol"><summary>¿Qué significa "60 %" junto al amperaje?</summary><div class="in">Es el ciclo de trabajo. A su amperaje máximo, el equipo puede soldar unos 6 de cada 10 minutos y necesita descansar el resto para no recalentarse.</div></details>
+<details data-f="sol"><summary>¿Qué aceite y qué combustible lleva?</summary><div class="in">Gasolina y aceite de motor de 4 tiempos. Revisa el nivel por el tapón medidor antes de cada uso y sigue la guía de arriba.</div></details>
+<details data-f="hid"><summary>¿Qué significan PSI y L/min?</summary><div class="in">PSI es la presión: qué tan fuerte sale el agua. L/min es el caudal: cuánta agua sale por minuto y arrastra la suciedad. Para trabajo pesado conviene tener las dos altas.</div></details>
+<details data-f="hid"><summary>¿Qué aceite lleva una hidrolavadora a gasolina?</summary><div class="in">El motor requiere aceite. Revisa el nivel por el tapón medidor antes de cada uso; el grado exacto está en el manual.</div></details>
+<details data-f="hid"><summary>¿Puedo encenderla sin conectar el agua?</summary><div class="in">No. Sin agua se dañan los sellos de la bomba. Conecta el agua, purga el aire apretando el gatillo y luego arranca.</div></details>
+<details data-f="hid"><summary>¿Para qué sirve una hidrolavadora a gasolina?</summary><div class="in">No depende de una toma de corriente, así que es útil en obra, fincas y lugares sin electricidad. Además alcanza presiones altas, de uso industrial.</div></details>
+</div></section>
+<section class="s alt" id="garantia"><div class="wrap">
+<h2>Servicio y garantía</h2><p class="lead">Tu equipo Elite viene respaldado.</p>
+<div class="gar">
+<div><b>1 año</b><span>de garantía limitada.</span></div>
+<div><b>Cobertura</b><span>Daños o defectos de fabricación, en mano de obra y materiales.</span></div>
+<div><b>Mantenimiento</b><span>Dentro del periodo de garantía, los servicios de mantenimiento son gratuitos en mano de obra (sujeto a cumplir los tiempos de mantenimiento).</span></div>
+</div>
+<p class="note" style="margin-top:14px">Conoce todo el portafolio en <a href="https://www.elitetools.co">www.elitetools.co</a> · <a href="https://www.ujueta.com">www.ujueta.com</a></p>
+</div></section>
+<footer><div class="wrap">Portafolio Elite 2026 · Datos del Catálogo Ujueta 2026 · Consulta más en <a href="https://www.ujueta.com">www.ujueta.com</a>. Los valores de la calculadora son referenciales y no reemplazan el criterio de un técnico.</div></footer>
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="Imagen ampliada"><img id="lbi" alt=""><div id="lbs"></div><div id="lbcard"><div id="lbt"></div><div id="lbspec" class="lbspec"></div><div id="lbd"></div></div><button id="lbx" type="button">Cerrar</button></div>
+<script src="script.js"></script>
+</body>
+</html>
